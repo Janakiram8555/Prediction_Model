@@ -1,0 +1,13 @@
+myenv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.git/
+.gitignore
+logs/
+*.log
+tempCodeRunnerFile.py

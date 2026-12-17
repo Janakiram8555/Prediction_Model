@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+myenv/
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# MLflow tracking & artifacts
+mlruns/
+mlartifacts/
+
+# Logs & local data
+logs/
+*.log
+data/*.csv
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
